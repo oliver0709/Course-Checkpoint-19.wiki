@@ -33,7 +33,7 @@ En primera instancia, el proceso tiene aspectos importantes (desde que escribimo
 
 4. **Ejecución en Dynos**
 
-- Dynos: Una vez que la aplicación está construida, se despliega en contenedores virtualizados llamados dynos. Los dynos son gestionados por la plataforma en la nube de Heroku, que se ejecuta en la infraestructura de Amazon EC2.
+Una vez que la aplicación está construida, se despliega en contenedores virtualizados llamados dynos. Los dynos son gestionados por la plataforma en la nube de Heroku, que se ejecuta en la infraestructura de Amazon EC2.
 
    > Los Dynos están diseñados para ejecutar código basado en user-specified command. Son los encargados de soportar la ejecución de las distintas aplicaciones que están desplegadas sobre Heroku Platform.
 
