@@ -33,17 +33,17 @@ En primera instancia, el proceso tiene aspectos importantes (desde que escribimo
 
 4. **Ejecución en Dynos**
 
-Una vez que la aplicación está construida, se despliega en contenedores virtualizados llamados dynos. Los dynos son gestionados por la plataforma en la nube de Heroku, que se ejecuta en la infraestructura de Amazon EC2.
+   Una vez que la aplicación está construida, se despliega en contenedores virtualizados llamados dynos. Los dynos son gestionados por la plataforma en la nube de Heroku, que se ejecuta en la infraestructura de Amazon EC2.
 
    > Los Dynos están diseñados para ejecutar código basado en user-specified command. Son los encargados de soportar la ejecución de las distintas aplicaciones que están desplegadas sobre Heroku Platform.
 
-Los dynos pueden ser de tres tipos:
+   Los dynos pueden ser de tres tipos:
 
   - Web: Se encarga de ejecutar aplicaciones web
   - Worker: Puede encargarse de ejecutar cualquier tipo de proceso que no sea web.
   - One-off: Suelen ser procesos de poca duración o temporales, que pueden funcionar de forma independiente a otros dynos que se encarguen de la ejecución global de la aplicación.
     
-Podemos destacar las siguientes características de los dynos:
+    Podemos destacar las siguientes características de los dynos:
 
 - Escalabilidad: La cantidad de Dynos asignados a una aplicación puede ser modificada en cualquier momento a través de la interfaz de comandos en línea de Heroku (Heroku CLI) o a través del dashboard de la aplicación.
 - Tamaño de los dynos: Heroku ofrece distintos tipos de dynos con diferentes capacidades de procesamiento y memoria.
